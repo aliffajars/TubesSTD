@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1797737993 source:c:\users\fajar\downloads\onlinelearningplatform\main.cpp
+	<iostream>
+	"mll.h"
+
+1797737986 c:\users\fajar\downloads\onlinelearningplatform\mll.h
+	<iostream>
+	<string>
+
+1797737961 source:c:\users\fajar\downloads\onlinelearningplatform\mll.cpp
+	"mll.h"
+
